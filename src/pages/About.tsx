@@ -298,7 +298,7 @@ const About = () => {
                             GitHub achievements
                         </h2>
 
-                        <div className="flex flex-wrap justify-center md:justify-start gap-3">
+                        <div className="flex flex-wrap justify-center md:justify-start md:max-w-40 gap-3">
                             {badgeAchievements.map(achievement => (
                                 <button
                                     type="button"

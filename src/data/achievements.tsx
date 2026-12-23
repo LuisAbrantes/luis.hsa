@@ -1,5 +1,6 @@
 import { Cpu, Star } from 'lucide-react';
 import type { GithubAchievement } from '@/types';
+import pairExtraordinaire from '@/assets/about/pairextraordinairebronze.webp';
 import pullShark from '@/assets/about/pullsharkbronze.png';
 import arcticVault from '@/assets/about/articcodevault.png';
 import yolo from '@/assets/about/yolo.png';
@@ -13,10 +14,16 @@ import quickdraw from '@/assets/about/quickdraw.png';
  */
 export const githubAchievements: GithubAchievement[] = [
     {
+        id: 8,
+        name: 'Pair Extraordinaire',
+        image: pairExtraordinaire,
+        description: 'Coauthored commits on merged pull requests (bronze tier, x2)'
+    },
+    {
         id: 1,
         name: 'Pull Shark',
         image: pullShark,
-        description: 'Created numerous accepted pull requests'
+        description: 'Created numerous accepted pull requests (bronze tier, x2)'
     },
     {
         id: 2,
