@@ -80,11 +80,7 @@ export const CREDENTIALS = [
         title: 'UC Berkeley AI Hackathon',
         detail: 'Cal Hacks, Berkeley, CA, 2025'
     },
-    { title: 'PennApps XXV', detail: 'University of Pennsylvania, 2024' },
-    {
-        title: 'Computer Science student',
-        detail: 'B.S. at IFSP since 2026, GPA 8.72 out of 10'
-    }
+    { title: 'PennApps XXV', detail: 'University of Pennsylvania, 2024' }
 ] as const;
 
 /** One-page résumé. The PDF is generated from the /resume page (`npm run resume`). */
