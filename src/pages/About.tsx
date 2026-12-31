@@ -233,7 +233,7 @@ const About = () => {
                                             index > 0 ? 'mt-8 pt-8 border-t border-zinc-900' : ''
                                         }`}
                                     >
-                                        <div className="sm:col-span-9 space-y-2">
+                                        <div className="sm:col-span-12 space-y-2">
                                             <div className="flex items-baseline gap-3 flex-wrap">
                                                 <h3 className="text-lg sm:text-xl font-bold text-white tracking-tight">
                                                     {item.degree}
@@ -251,16 +251,6 @@ const About = () => {
                                                 </p>
                                             ))}
                                         </div>
-                                        {item.gpa && (
-                                        <div className="sm:col-span-3 sm:text-right">
-                                            <span className="text-3xl sm:text-4xl font-mono font-bold text-white tracking-tight block">
-                                                {item.gpa}
-                                            </span>
-                                            <span className="text-[11px] font-mono text-zinc-500 uppercase tracking-wider">
-                                                {item.gpaLabel}
-                                            </span>
-                                        </div>
-                                        )}
                                     </div>
                                 ))}
                             </div>
