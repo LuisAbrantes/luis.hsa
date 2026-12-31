@@ -15,7 +15,7 @@ export const PERSON = {
     ],
     jobTitle: 'Software Engineer',
     description:
-        'Software engineer building LLM agents, agent harnesses and full-stack products. Previously on the AI team at Kaffa Tech, Google Student Ambassador (2026) and Computer Science student at Instituto Federal de São Paulo (IFSP).',
+        'Software engineer building LLM agents, agent harnesses and full-stack products. Previously on the AI team at Kaffa Tech and Google Student Ambassador (2026).',
     /** First-person summary shown on the home page. */
     statement:
         'I build LLM agents and the full-stack products around them, and I write about agent harness engineering: the structured context that makes an agent reliable.',
