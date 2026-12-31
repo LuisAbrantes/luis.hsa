@@ -8,9 +8,9 @@
 ## 1. Identity, Career Positioning & Core Truths
 
 - **Full Name:** Luis Henrique Abrantes (Aliases: *Luis Abrantes*, *luis.hsa*). Legal name: *Luis Henrique dos Santos Abrantes* (never "Silva").
-- **Core Title:** Software Engineer & Applied AI Developer
+- **Core Title:** Software Engineer
 - **Specialization:** **LLM agents with tool calling**, **agent harness engineering** and **full-stack products**. Only claim what the public repositories or the internship description back: no "production RAG", "multi-agent orchestration" or "evaluation loops" unless a project on the site shows it.
-- **Looking for:** internships and junior roles in software engineering and applied AI. Based in Brazil (UTC-3). Do not publish where he would like to work or relocate to: his longer-term goals are context for shaping the site, not copy. Say nothing about visas, work authorization or graduation dates.
+- **Looking for:** software engineering roles. Do not present him as an intern or junior; the Kaffa Tech job title stays as officially held. Based in Brazil (UTC-3). Do not publish where he would like to work or relocate to: his longer-term goals are context for shaping the site, not copy. Say nothing about visas, work authorization or graduation dates.
 - **🚨 CRITICAL RULE:** **NEVER label Luis as a "computer science researcher" or "academic researcher".** He is an active software engineer building production systems, developer tooling, and applied AI applications for industry roles.
 
 ### Key Biographical Facts:

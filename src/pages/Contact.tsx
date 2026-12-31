@@ -14,7 +14,7 @@ export const meta: MetaFunction = () =>
     pageMeta({
         title: TITLE,
         description:
-            'Contact Luis Henrique Abrantes about software engineering and applied AI internships and junior roles. Email, LinkedIn, GitHub and Devpost.',
+            'Contact Luis Henrique Abrantes about software engineering roles. Email, LinkedIn, GitHub and Devpost.',
         path: '/contact',
         jsonLd: [
             webPageNode('ContactPage', '/contact', TITLE),

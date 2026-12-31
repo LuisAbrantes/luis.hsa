@@ -24,6 +24,6 @@ export const timeline: TimelineEntry[] = [
     {
         year: '2026',
         description:
-            'Started the B.S. in Computer Science at IFSP and was selected as a Google Student Ambassador. Interned at Kaffa Tech, building tools and on-demand skill generation for its AI agent platform.'
+            'Started the B.S. in Computer Science at IFSP and was selected as a Google Student Ambassador. Worked on the AI team at Kaffa Tech, building tools and on-demand skill generation for its AI agent platform.'
     }
 ];

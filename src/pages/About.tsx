@@ -14,13 +14,13 @@ import { CONTACT_EMAIL } from '@/data/socials';
 import { breadcrumbNode, pageMeta, webPageNode } from '@/lib/seo';
 import type { GithubAchievement } from '@/types';
 
-const TITLE = 'About Luis Henrique Abrantes | Software Engineer & Applied AI';
+const TITLE = 'About Luis Henrique Abrantes | Software Engineer';
 
 export const meta: MetaFunction = () =>
     pageMeta({
         title: TITLE,
         description:
-            'Luis Henrique Abrantes: coding since age nine, software engineer intern on the AI team at Kaffa Tech, Computer Science at IFSP, focused on agent harnesses.',
+            'Luis Henrique Abrantes: coding since age nine, previously on the AI team at Kaffa Tech, Computer Science at IFSP, focused on agent harnesses.',
         path: '/about',
         ogType: 'profile',
         jsonLd: [
@@ -123,7 +123,7 @@ const About = () => {
                                     I started programming at nine, guided by curiosity and by my father, who is also a software engineer. Ten years on, I am studying Computer Science at Instituto Federal de São Paulo (IFSP), a tuition-free federal institute that admits by competitive public exam.
                                 </p>
                                 <p>
-                                    My work is applied AI: LLM agents and the structured context that makes them reliable. As an intern at Kaffa Tech I built tools and on-demand skill generation for an AI agent platform. On my own I built{' '}
+                                    My work is applied AI: LLM agents and the structured context that makes them reliable. At Kaffa Tech I built tools and on-demand skill generation for an AI agent platform. On my own I built{' '}
                                     <Link to="/projects/college-list-ai" className={inlineLink}>
                                         College List AI
                                     </Link>
