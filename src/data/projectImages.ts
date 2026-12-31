@@ -11,6 +11,7 @@ import publishingPipeline from '@/assets/projects/publishingPipeline.png';
 import brazilWildfire from '@/assets/projects/brazilWildfire.png';
 import activationIntelligence from '@/assets/projects/activationIntelligence.png';
 import cyberTeens from '@/assets/projects/cyberTeens.png';
+import aiEngineeringCourse from '@/assets/projects/aiEngineeringCourse.png';
 
 import encantosScreen from '@/assets/projects/screens/encantos-do-forno.webp';
 import webdevScreen from '@/assets/projects/screens/webdevclasses.webp';
@@ -25,6 +26,7 @@ export const projectImages: Record<string, string> = {
     'college-list-ai': collegeListAI,
     'girltalk-ai': girlTalkAi,
     speakscribe: speakScribe,
+    'ai-engineering-course': aiEngineeringCourse,
     'harness-study': harnessStudy,
     'publishing-pipeline': publishingPipeline,
     'brazil-wildfire': brazilWildfire,

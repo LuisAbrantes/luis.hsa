@@ -124,6 +124,30 @@ export const projects: Project[] = [
         ]
     },
     {
+        id: 16,
+        slug: 'ai-engineering-course',
+        title: 'AI Engineering Course',
+        year: '2026',
+        context: 'Personal project · Built with Claude Code',
+        shortDescription:
+            "A study platform in Portuguese based on Chip Huyen's book AI Engineering, with 10 chapters, 252 interactive lessons and progress saved per account.",
+        fullDescription: [
+            "AI Engineering Course is an independent study platform in Portuguese, based on Chip Huyen's book AI Engineering. It is organized into 10 chapters and 252 interactive lessons.",
+            'Students create an account and sign in, and their progress is saved to it, so they can pick up where they left off. The app is built with Next.js and Supabase and deployed on Vercel.',
+            'I built it with Claude Code. The source code is in a private repository, and the lessons open after sign-in.'
+        ].join('\n\n'),
+        technologies: ['Next.js', 'Supabase', 'Vercel', 'Claude Code'],
+        category: 'Web App',
+        // Private repo: no `github` link.
+        demo: 'https://aiengineercourse.luisabrantes.dev',
+        highlights: [
+            '10 chapters and 252 interactive lessons, in Portuguese',
+            'Account sign-in, with progress saved per account',
+            'Next.js and Supabase, deployed on Vercel',
+            'Built with Claude Code'
+        ]
+    },
+    {
         id: 14,
         slug: 'harness-study',
         title: 'Harness Study',
