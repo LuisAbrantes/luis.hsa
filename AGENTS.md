@@ -15,9 +15,10 @@
 
 ### Key Biographical Facts:
 1. **Origin:** Started programming at age nine, guided by curiosity and mentored by his father (who is also a software engineer).
-2. **Education at IFSP** (a tuition-free federal institute with admission by competitive public exam; describe it that way, since "merit-funded" and "8-year" confuse readers outside Brazil):
+2. **Education at IFSP** (a tuition-free federal institute):
    - **B.S. in Computer Science (4-Year Degree · 2026 – Present):** Current GPA: **8.72 out of 10** • Instituto Federal de São Paulo (IFSP).
-   - **Technical High School Diploma in Informatics (4-Year Program · 2022 – 2024):** Final GPA: **8.34 out of 10** • Admitted in the top 10 of 181 candidates for 40 seats • Completed the capstone project (*TutorTime*) ahead of schedule during junior year.
+   - **Technical High School Diploma in Informatics (4-Year Program · 2022 – 2024):** Completed the capstone project (*TutorTime*) ahead of schedule during junior year.
+   - **Tone:** present Luis as a working engineer, not a student. Do not publish "my first", "learning project", the high school GPA, class leader or representative roles, the IFSP entrance exam, or courses under 2 hours.
 3. **Key Honors & Hackathons:**
    - **Google Student Ambassador (2026 Global Cohort)**
    - **UC Berkeley AI Hackathon (Cal Hacks 2025 · Berkeley, California):** Built *GirlTalk AI* with a team of four. The event was held on the UC Berkeley campus, not in San Francisco.
@@ -25,6 +26,7 @@
    - **UNICAMP Quantum & Physics Camps (FIFE - Física nas Férias):** Intensive cohorts in Theoretical Cosmology (2024) and Quantum Computing (2025) at Gleb Wataghin Physics Institute (IFGW).
    - **Brazilian Olympiad in Informatics (OBI 2024):** Qualified for the second of three phases.
 4. **Professional Experience:**
+   - **RKS (Oct 2026 – Present):** Freelance Software Engineer. Built RKS Market (rksmarket.com.br). Say nothing else about it unless Luis provides it.
    - **Kaffa Tech (Jun 2026 – Aug 2026 · 3 mos):** Software Engineer Intern, AI team. Built tools and integrations for the AI agent platform, implemented on-demand skill generation during agent setup, and debugged agent execution workflows.
 5. **Technical Papers & Writing:**
    - Published at **[https://papers.luisabrantes.dev](https://papers.luisabrantes.dev)** (standalone subdomain).

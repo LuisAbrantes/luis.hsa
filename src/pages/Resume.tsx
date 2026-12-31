@@ -152,7 +152,8 @@ const Resume = () => (
                             <span>{item.period}</span>
                         </div>
                         <p className="resume-muted">
-                            {item.school} · GPA {item.gpa} out of 10
+                            {item.school}
+                            {item.gpa && ` · GPA ${item.gpa} out of 10`}
                         </p>
                     </div>
                 ))}

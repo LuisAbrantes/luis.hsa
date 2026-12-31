@@ -12,7 +12,7 @@ export const education: Education[] = [
         gpa: '8.72',
         gpaLabel: 'Current GPA, out of 10',
         notes: [
-            'Four-year degree at a tuition-free federal institute, with admission by competitive public exam.',
+            'Four-year degree at a tuition-free federal institute.',
             'Core computer science plus coursework in machine learning, deep learning and computer vision.'
         ]
     },
@@ -20,11 +20,9 @@ export const education: Education[] = [
         degree: 'Technical High School Diploma in Informatics',
         school: 'Instituto Federal de São Paulo (IFSP), Jacareí campus',
         period: '2022 – 2024',
-        gpa: '8.34',
-        gpaLabel: 'Final GPA, out of 10',
         notes: [
             'Four-year program that combines high school with a technical course in software development.',
-            'Admitted in the top 10 of 181 candidates for 40 seats. Finished the TutorTime capstone ahead of schedule, in my junior year.'
+            'Finished the TutorTime capstone ahead of schedule, in my junior year.'
         ]
     }
 ];

@@ -39,7 +39,7 @@ export const certificates: Certificate[] = [
         hours: 60,
         logo: '/static/logos/upenn.svg',
         description:
-            'Built SpeakScribe with a team in Philadelphia, among more than 360 participants over three days. It was my first academic trip abroad, paid for with a fundraiser I organized.',
+            'Built SpeakScribe with a team in Philadelphia, among more than 360 participants over three days. I paid for the trip with a fundraiser I organized.',
         link: { href: '/projects/speakscribe', label: 'SpeakScribe project' }
     },
     {
@@ -108,15 +108,6 @@ export const certificates: Certificate[] = [
             'Discovered the olympiad and co-organized its first edition on campus: more than 300 students, teachers and staff took part, and Kumon and Yázigi provided prizes. Over two years, about 50 participants earned medals.'
     },
     {
-        id: 'class-leader',
-        title: 'Class leader, five school years',
-        organization: 'IFSP and my previous school',
-        date: '2020–2025',
-        group: 'leadership',
-        description:
-            'Elected by classmates in 2020 and every year from 2022 to 2025, with between 80% and 100% of the vote.'
-    },
-    {
         id: 'arinter-ambassador',
         title: 'International Relations Office (ARINTER) ambassador',
         organization: 'IFSP',
@@ -172,15 +163,6 @@ export const certificates: Certificate[] = [
         date: '2023',
         group: 'competitions',
         description: 'Reached the third of four phases.'
-    },
-    {
-        id: 'ifsp-entrance-exam',
-        title: 'IFSP entrance exam',
-        organization: 'IFSP',
-        date: '2021',
-        group: 'competitions',
-        description:
-            'Placed between 6th and 10th among 181 candidates for 40 seats.'
     },
 
     // ── Courses and certificates ───────────────────────────────────────
@@ -247,22 +229,6 @@ export const certificates: Certificate[] = [
         date: '2024',
         group: 'courses',
         hours: 3
-    },
-    {
-        id: 'ibm-pytorch',
-        title: 'Getting Started with Machine Learning with PyTorch',
-        organization: 'IBM Skills Network',
-        date: '2025',
-        group: 'courses',
-        hours: 1
-    },
-    {
-        id: 'nvidia-building-a-brain',
-        title: 'Building a Brain in 10 Minutes',
-        organization: 'NVIDIA Deep Learning Institute',
-        date: '2025',
-        group: 'courses',
-        hours: 0.5
     }
 ];
 

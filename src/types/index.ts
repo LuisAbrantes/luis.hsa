@@ -109,9 +109,9 @@ export interface Education {
     degree: string;
     school: string;
     period: string;
-    gpa: string;
+    gpa?: string;
     /** Says which grade it is and on what scale. */
-    gpaLabel: string;
+    gpaLabel?: string;
     notes: string[];
 }
 

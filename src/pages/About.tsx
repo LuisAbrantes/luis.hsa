@@ -120,7 +120,7 @@ const About = () => {
 
                             <div className="space-y-4 text-base sm:text-lg text-zinc-300 font-light leading-relaxed pt-1 max-w-3xl">
                                 <p>
-                                    I started programming at nine, guided by curiosity and by my father, who is also a software engineer. Ten years on, I am studying Computer Science at Instituto Federal de São Paulo (IFSP), a tuition-free federal institute that admits by competitive public exam.
+                                    I started programming at nine, guided by curiosity and by my father, who is also a software engineer. Ten years on, I am studying Computer Science at Instituto Federal de São Paulo (IFSP), a tuition-free federal institute.
                                 </p>
                                 <p>
                                     My work is applied AI: LLM agents and the structured context that makes them reliable. At Kaffa Tech I built tools and on-demand skill generation for an AI agent platform. On my own I built{' '}
@@ -251,6 +251,7 @@ const About = () => {
                                                 </p>
                                             ))}
                                         </div>
+                                        {item.gpa && (
                                         <div className="sm:col-span-3 sm:text-right">
                                             <span className="text-3xl sm:text-4xl font-mono font-bold text-white tracking-tight block">
                                                 {item.gpa}
@@ -259,6 +260,7 @@ const About = () => {
                                                 {item.gpaLabel}
                                             </span>
                                         </div>
+                                        )}
                                     </div>
                                 ))}
                             </div>
