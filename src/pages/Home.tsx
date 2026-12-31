@@ -248,7 +248,7 @@ const Home = () => {
                     >
                         <div className="inline-flex items-center gap-1.5 sm:gap-2 px-3.5 py-1.5 rounded-full border border-white/15 bg-black/70 backdrop-blur-md text-[10px] sm:text-xs font-mono text-zinc-300 shadow-2xl">
                             <span className="w-1.5 h-1.5 sm:w-2 sm:h-2 rounded-full bg-emerald-400 animate-pulse" />
-                            <span>SOFTWARE ENGINEER & APPLIED AI DEVELOPER</span>
+                            <span>SOFTWARE ENGINEER</span>
                         </div>
 
                         <h1 className="text-3xl sm:text-5xl md:text-6xl lg:text-7xl font-bold tracking-tighter text-white drop-shadow-2xl">
@@ -824,7 +824,7 @@ const Home = () => {
                     <div className="max-w-3xl space-y-6">
                         <Eyebrow>Next step</Eyebrow>
                         <h2 id="closing-title" className="text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight text-white leading-[1.08]">
-                            Hiring for an internship or a junior role?
+                            Hiring a software engineer?
                         </h2>
                         <p className="text-base sm:text-lg text-zinc-300 font-light leading-relaxed">
                             I would like to hear about it. Write to{' '}

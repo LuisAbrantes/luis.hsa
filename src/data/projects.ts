@@ -295,12 +295,11 @@ export const projects: Project[] = [
         slug: 'brazil-wildfire',
         title: 'brazilWildfire',
         year: '2026',
-        context: 'Learning project',
         shortDescription:
-            'A Python pipeline and Streamlit dashboard over 30 days of satellite fire-hotspot data for Brazil from INPE. My first data project.',
+            'A Python pipeline and Streamlit dashboard over 30 days of satellite fire-hotspot data for Brazil from INPE.',
         fullDescription: [
             "brazilWildfire downloads the monthly fire-hotspot files published by INPE, Brazil's space research institute, keeps the last 30 days, cleans them with pandas and aggregates them by state, day and biome. A Streamlit page then shows the totals, a daily series, the ten states with the most hotspots, the split by biome and a map.",
-            "It was my first data project and my first project with Claude Code, which I set up as a tutor: the instructions in the repository tell it to work alongside me and explain each step, and the code keeps those explanations as comments."
+            "I built it with Claude Code, which I set up as a tutor: the instructions in the repository tell it to work alongside me and explain each step, and the code keeps those explanations as comments."
         ].join('\n\n'),
         technologies: ['Python', 'pandas', 'Streamlit', 'Altair', 'Claude Code'],
         category: 'Data Project',
@@ -320,7 +319,7 @@ export const projects: Project[] = [
         team: true,
         year: '2024–2025',
         shortDescription:
-            'A directory of the peer-tutoring sessions at my school: students browse subjects and find sessions by day and room, and staff manage the schedule. My first full-stack application.',
+            'A directory of the peer-tutoring sessions at my school: students browse subjects and find sessions by day and room, and staff manage the schedule.',
         fullDescription: [
             'TutorTime lists the peer-tutoring sessions at IFSP Jacareí. Staff register subjects and sessions with day, time, room, tutor and teacher, and students browse a subject, filter its sessions and mark their interest. It started in 2024 as my capstone project, built with a small team as a server-rendered app on Express and Handlebars with Sequelize, first on MySQL and later on PostgreSQL.',
             'In 2025 we added a React and Vite client with a calendar view, sharing by QR code, WhatsApp and email, and an AI tutor chat on Gemini 2.0 Flash that asks how deep an answer the student wants before it explains.'
@@ -355,7 +354,7 @@ export const projects: Project[] = [
         shortDescription:
             'A site where I published the exercises and examples from each web development class of my technical course, so classmates who missed a lecture could catch up.',
         fullDescription: [
-            'As class representative during the first semester of 2025, I kept a public record of our web development course at IFSP for my class of 40. After each class I added the exercises and examples from that week: HTML, CSS, responsive layouts, JavaScript, DOM manipulation and API calls with Axios.',
+            'During the first semester of 2025, I kept a public record of our web development course at IFSP for my class. After each class I added the exercises and examples from that week: HTML, CSS, responsive layouts, JavaScript, DOM manipulation and API calls with Axios.',
             'The repository holds 13 class folders and 5 assessments, added weekly from February to June 2025 over 71 commits. A React and Vite index page lists the classes with search, and each class is a set of plain HTML, CSS and JavaScript pages. Our instructors recommended it to the class as a study resource.'
         ].join('\n\n'),
         technologies: ['React', 'Vite', 'Tailwind CSS', 'HTML', 'CSS', 'JavaScript'],
@@ -364,8 +363,7 @@ export const projects: Project[] = [
         demo: 'https://webdevclasses.vercel.app/',
         highlights: [
             '13 classes and 5 assessments published weekly over one semester',
-            'React index with search over plain HTML, CSS and JavaScript class pages',
-            'Kept up as class representative for a class of 40'
+            'React index with search over plain HTML, CSS and JavaScript class pages'
         ]
     },
     {

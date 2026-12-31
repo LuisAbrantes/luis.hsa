@@ -9,12 +9,12 @@ export const timeline: TimelineEntry[] = [
     {
         year: '2022',
         description:
-            'Entered the integrated technical high school in Informatics at Instituto Federal de São Paulo (IFSP), a tuition-free federal institute, after placing in the top 10 of 181 candidates for 40 seats.'
+            'Entered the integrated technical high school in Informatics at Instituto Federal de São Paulo (IFSP), a tuition-free federal institute.'
     },
     {
         year: '2024',
         description:
-            'Built TutorTime, my first full-stack application and my capstone project, ahead of schedule in my junior year. Traveled to Philadelphia for PennApps XXV at the University of Pennsylvania, my first academic trip abroad, paid for with a fundraiser I organized.'
+            'Built TutorTime, a full-stack application and my capstone project, ahead of schedule in my junior year. Traveled to Philadelphia for PennApps XXV at the University of Pennsylvania, a trip I paid for with a fundraiser I organized.'
     },
     {
         year: '2025',
@@ -24,6 +24,6 @@ export const timeline: TimelineEntry[] = [
     {
         year: '2026',
         description:
-            'Started the B.S. in Computer Science at IFSP and was selected as a Google Student Ambassador. Interned at Kaffa Tech, building tools and on-demand skill generation for its AI agent platform.'
+            'Started the B.S. in Computer Science at IFSP and was selected as a Google Student Ambassador. Worked on the AI team at Kaffa Tech, building tools and on-demand skill generation for its AI agent platform.'
     }
 ];

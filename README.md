@@ -1,6 +1,6 @@
 # luisabrantes.dev
 
-Portfolio of Luis Henrique Abrantes, Software Engineer & Applied AI Developer.
+Portfolio of Luis Henrique Abrantes, Software Engineer.
 
 Live at [luisabrantes.dev](https://luisabrantes.dev/).
 

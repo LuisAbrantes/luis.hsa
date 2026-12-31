@@ -20,7 +20,7 @@ export const meta: MetaFunction = () =>
     pageMeta({
         title: TITLE,
         description:
-            'Résumé of Luis Henrique Abrantes: software engineer intern on the AI team at Kaffa Tech, Computer Science at IFSP, projects in LLM agents and full-stack work.',
+            'Résumé of Luis Henrique Abrantes: software engineer, previously on the AI team at Kaffa Tech, Computer Science at IFSP, projects in LLM agents and full-stack work.',
         path: '/resume',
         ogType: 'profile',
         jsonLd: [
@@ -152,7 +152,8 @@ const Resume = () => (
                             <span>{item.period}</span>
                         </div>
                         <p className="resume-muted">
-                            {item.school} · GPA {item.gpa} out of 10
+                            {item.school}
+                            {item.gpa && ` · GPA ${item.gpa} out of 10`}
                         </p>
                     </div>
                 ))}

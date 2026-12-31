@@ -12,7 +12,7 @@
 
 ## Core Agent Mandates
 
-1. **Identity:** Luis Henrique Abrantes — Software Engineer & Applied AI Developer (NEVER "computer science researcher"). Legal name: Luis Henrique dos Santos Abrantes.
+1. **Identity:** Luis Henrique Abrantes — Software Engineer (NEVER "computer science researcher"). Legal name: Luis Henrique dos Santos Abrantes.
 2. **Design:** Ultra-dark mode `#07080b`, open typographic layouts, zero generic cards, non-draggable images (`draggable={false}`, `user-select: none`).
 3. **SEO & GEO:** Every route is pre-rendered to static HTML (React Router framework mode, `ssr: false` + `prerender`). There is no `index.html` and no hand-written fallback. When modifying projects, experience, or milestones:
    - Edit `src/data/*` only. Metadata, JSON-LD, sitemap and HTML are generated from it (`src/lib/seo.ts`, `src/data/site.ts`).

@@ -64,9 +64,9 @@ html {
    A white sheet on screen; the whole page in print. Sizes are in points so
    the PDF generated from this page fits one US Letter page. */
 .resume-sheet {
-    padding: 0.45in 0.55in 0.3in;
+    padding: 0.35in 0.55in 0.2in;
     font-size: 8.6pt;
-    line-height: 1.31;
+    line-height: 1.25;
     color: #18181b;
 }
 
@@ -95,7 +95,7 @@ html {
 }
 
 .resume-section-title {
-    margin-top: 7pt;
+    margin-top: 5pt;
     margin-bottom: 3pt;
     padding-bottom: 2pt;
     border-bottom: 0.75pt solid #d4d4d8;
@@ -108,7 +108,7 @@ html {
 }
 
 .resume-entry + .resume-entry {
-    margin-top: 5pt;
+    margin-top: 3.5pt;
 }
 
 .resume-entry-head {

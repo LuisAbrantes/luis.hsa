@@ -2,6 +2,14 @@ import type { Experience } from '@/types';
 
 export const experiences: Experience[] = [
     {
+        role: 'Freelance Software Engineer',
+        company: 'RKS',
+        period: 'Oct 2026 – Present',
+        url: 'https://rksmarket.com.br',
+        current: true,
+        description: 'Built RKS Market (rksmarket.com.br).'
+    },
+    {
         role: 'Software Engineer Intern, AI team',
         company: 'Kaffa Tech',
         period: 'Jun 2026 – Aug 2026 · 3 mos',
