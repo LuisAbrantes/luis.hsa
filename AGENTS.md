@@ -132,3 +132,16 @@ After a build, spot-check the generated HTML in `build/client/` (for example `bu
 - **Configuration (`vercel.json`):** build command `npm run build`, output directory `build/client`. There is **no catch-all rewrite**: each route is a real file, and unknown URLs get `404.html` with a 404 status.
 - **Redirects:** `www.luisabrantes.dev` to the apex domain, trailing slashes removed.
 - **Caching:** `/assets/*` (hashed) is immutable for a year; `/static/*` and `/images/*` for a day.
+
+### How changes land
+- **Branch and pull request, always.** A push to `main` publishes the site at once, so never push or merge there without Luis's ok. Each pull request gets a Vercel preview: send him that link with one or two lines on what changed.
+- **Explain the why.** Luis wants to learn from each change: say what changed in the architecture and why, in short Portuguese. Code, comments and site copy stay in English.
+- **Keep it public-safe.** This repository is public. Never commit a key, a `.env` file, a phone number, client information or anything personal that is not already on the site.
+- **Ask instead of guessing** when a fact about Luis is missing, and ask before deleting a file.
+
+---
+
+## 6. Current State (December 31, 2026)
+
+- The site is live and complete. The title is only "Software Engineer", RKS is the first experience, and the student framing is gone from the home page and About.
+- No change is pending. The next ones come from Luis: a new project, experience or credential, edited in `src/data/*` as described in 3.2.
